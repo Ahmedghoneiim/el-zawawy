@@ -5,8 +5,8 @@
   "type": "module",
   "description": "Production React + Vite landing site for El Zawawy Quran.",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview"
   },
   "engines": {
